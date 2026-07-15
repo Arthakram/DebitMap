@@ -273,7 +273,7 @@ export function DebitMapDashboard() {
       <footer>
         <div className="brand"><span className="brand-mark">D</span><span>DebitMap</span></div>
         <p>A working consumer-finance prototype. Predictions are estimates, not payment instructions.</p>
-        <div><a href="/debitmap-android.apk" download>APK</a><a href="https://github.com/rish106-hub/debitmap" target="_blank" rel="noreferrer">Source</a><a href="#top">Back to top ↑</a></div>
+        <div><a href="/debitmap-android.apk" download>APK</a><a href="https://github.com/Arthakram/DebitMap" target="_blank" rel="noreferrer">Source</a><a href="#top">Back to top ↑</a></div>
       </footer>
     </main>
   );

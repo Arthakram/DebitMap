@@ -6,6 +6,7 @@ DebitMap answers one question: **which recurring payments are likely to debit me
 
 - Live demo: [debitmap-watch.hackathon481443.chatgpt.site](https://debitmap-watch.hackathon481443.chatgpt.site)
 - Android APK: [download the debug build](https://debitmap-watch.hackathon481443.chatgpt.site/debitmap-android.apk)
+- Source: [Arthakram/DebitMap](https://github.com/Arthakram/DebitMap)
 
 It turns Indian bank and payment messages into an explainable commitment calendar. It detects subscriptions, UPI AutoPay, card payments, EMIs, insurance, utilities, NACH, and standing instructions when the messages contain enough evidence.
 
@@ -52,6 +53,7 @@ Run checks with:
 
 ```bash
 npm test
+npm run security:check
 ```
 
 ## Run the FastAPI service
